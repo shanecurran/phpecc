@@ -11,7 +11,7 @@ build:
         redis: false
         postgresql: false
         php:
-           version: 7.2
+           version: 8.2
            ini:
                'zend.assertions': '1'
                'assert.exception': '1'
@@ -90,4 +90,3 @@ checks:
             verify_interface_like_constraints: true
             verify_documented_constraints: true
             verify_parent_constraints: true
-
